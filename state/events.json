@@ -416,7 +416,7 @@
  "lake:Fair Haven:2026-11-30": {
   "best_spot": "Lake Ontario \u00b7 Fair Haven",
   "briefing": null,
-  "bust": 32,
+  "bust": 20,
   "class": "lake_wind",
   "created": "2026-11-26",
   "day_grades": [
@@ -437,8 +437,8 @@
   "region": "NY",
   "spot_notes": "east end wind event",
   "state": "CONFIRMED",
-  "summary": "Lake wind event \u00b7 Fair Haven \u00b7 2026-11-30 to 2026-11-30 \u00b7 GOOD \u00b7 bust 32%",
-  "tod_window": "10am-7pm",
+  "summary": "Lake wind event \u00b7 Fair Haven \u00b7 2026-11-30 to 2026-11-30 \u00b7 GOOD \u00b7 bust 20%",
+  "tod_window": "9am-7pm",
   "travel": "drive",
   "wind_hi": null,
   "wind_label": "onshore",
@@ -557,7 +557,7 @@
  "lake:Oswego east:2026-11-30": {
   "best_spot": "Lake Ontario \u00b7 Oswego east",
   "briefing": null,
-  "bust": 32,
+  "bust": 20,
   "class": "lake_wind",
   "created": "2026-11-26",
   "day_grades": [
@@ -578,8 +578,8 @@
   "region": "NY",
   "spot_notes": "east end wind event",
   "state": "CONFIRMED",
-  "summary": "Lake wind event \u00b7 Oswego east \u00b7 2026-11-30 to 2026-11-30 \u00b7 FAIR \u00b7 bust 32%",
-  "tod_window": "12pm-6pm",
+  "summary": "Lake wind event \u00b7 Oswego east \u00b7 2026-11-30 to 2026-11-30 \u00b7 FAIR \u00b7 bust 20%",
+  "tod_window": "10am-5pm",
   "travel": "drive",
   "wind_hi": null,
   "wind_label": "onshore",
@@ -1279,7 +1279,7 @@
  "lake:Sodus:2026-11-30": {
   "best_spot": "Lake Ontario \u00b7 Sodus",
   "briefing": null,
-  "bust": 32,
+  "bust": 20,
   "class": "lake_wind",
   "created": "2026-11-26",
   "day_grades": [
@@ -1300,8 +1300,8 @@
   "region": "NY",
   "spot_notes": "east end wind event",
   "state": "CONFIRMED",
-  "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-11-30 to 2026-11-30 \u00b7 FAIR \u00b7 bust 32%",
-  "tod_window": "10am-7pm",
+  "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-11-30 to 2026-11-30 \u00b7 FAIR \u00b7 bust 20%",
+  "tod_window": "9am-7pm",
   "travel": "drive",
   "wind_hi": null,
   "wind_label": "onshore",
