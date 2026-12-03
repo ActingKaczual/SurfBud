@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-10-30",
-   "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Fri-Mon (9/4-9/7)",
-   "at": "16:59"
-  },
-  {
-   "day": "2026-10-30",
-   "title": "It's on: Long Sands (ME) Sat-Mon (9/5-9/7)",
-   "at": "16:59"
-  },
-  {
    "day": "2026-10-31",
    "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Sat-Sun (9/5-9/6)",
    "at": "16:03"
@@ -299,19 +289,19 @@
    "day": "2026-12-02",
    "title": "Worth a look: Ditch Plains (NY) Sun-Tue (9/27-9/29)",
    "at": "08:55"
+  },
+  {
+   "day": "2026-12-03",
+   "title": "It's on: Narragansett Town Beach (RI) Sun-Wed (9/27-9/30)",
+   "at": "13:18"
+  },
+  {
+   "day": "2026-12-03",
+   "title": "It's on: Narragansett Town Beach (RI) Mon-Tue (9/28-9/29)",
+   "at": "13:18"
   }
  ],
  "queue": [
-  {
-   "title": "It's on: Narragansett Town Beach (RI) Sun-Wed (9/27-9/30)",
-   "body": "46% go, 5% bust. Overhead (4-5 ft). Offshore wind (5-12mph). 4.75hr drive (280mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-2eb0c59d05.html"
-  },
-  {
-   "title": "It's on: Narragansett Town Beach (RI) Mon-Tue (9/28-9/29)",
-   "body": "65% go, 5% bust. Waist-high (2-3 ft). Cross wind (6-12mph). 4.75hr drive (280mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-17b4f800b1.html"
-  },
   {
    "title": "It's on: [FLY OK] Rockaway Beach (NY) Tue-Sat (9/29-10/3)",
    "body": "54% go, 5% bust. Knee-high (1-2 ft). Light wind (5-11mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
@@ -1406,6 +1396,11 @@
    "title": "Brewing: [FLY OK] Rockaway Beach (NY) Sat-Tue (12/5-12/8)",
    "body": "46% go, 6% bust. Waist-high (1-2 ft). Cross wind (7-16mph). 4.75hr drive (240mi) or fly: fares not configured. Speculative; will confirm or call off. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-6d610b1829.html"
+  },
+  {
+   "title": "Worth a look: Ditch Plains (NY) Fri-Sat (12/4-12/5)",
+   "body": "31% go, 5% bust. Knee-high (1-2 ft). Cross wind (9-13mph). 6hr drive (310mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-64aa4e57f5.html"
   }
  ]
 }
