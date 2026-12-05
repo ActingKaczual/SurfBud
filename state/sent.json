@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-01",
-   "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Mon (9/7)",
-   "at": "17:05"
-  },
-  {
-   "day": "2026-11-01",
-   "title": "Worth a look: Long Sands (ME) Mon (9/7)",
-   "at": "17:05"
-  },
-  {
    "day": "2026-11-02",
    "title": "Brewing: [FLY OK] Rockaway Beach (NY) Thu-Fri (9/10-9/11)",
    "at": "20:44"
@@ -299,19 +289,19 @@
    "day": "2026-12-04",
    "title": "Worth a look: Ditch Plains (NY) Tue-Wed (9/29-9/30)",
    "at": "11:00"
+  },
+  {
+   "day": "2026-12-05",
+   "title": "Worth a look: Narragansett Town Beach (RI) Tue (9/29)",
+   "at": "19:13"
+  },
+  {
+   "day": "2026-12-05",
+   "title": "Worth a look: Ditch Plains (NY) Wed (9/30)",
+   "at": "19:13"
   }
  ],
  "queue": [
-  {
-   "title": "Worth a look: Narragansett Town Beach (RI) Tue (9/29)",
-   "body": "30% go, 5% bust. Knee-high (1-2 ft). Light wind (6mph). 4.75hr drive (280mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-2e922ee907.html"
-  },
-  {
-   "title": "Worth a look: Ditch Plains (NY) Wed (9/30)",
-   "body": "55% go, 5% bust. Knee-high (1-2 ft). Light wind (3mph). 6hr drive (310mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-99ca7f15b5.html"
-  },
   {
    "title": "Worth a look: Narragansett Town Beach (RI) Wed (9/30)",
    "body": "28% go, 5% bust. Knee-high (1-2 ft). Light wind (4mph). 4.75hr drive (280mi). Tap for digest.",
@@ -1426,6 +1416,21 @@
    "title": "Brewing: [LAKE] Lake Ontario  Sodus (NY) Mon (12/7)",
    "body": "60% go, 44% bust. Onshore wind (18mph). Window 6am-7pm. 1.75hr drive (80mi). Speculative; will confirm or call off. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-7f1a1c629b.html"
+  },
+  {
+   "title": "It's on: Ditch Plains (NY) Sat (12/5)",
+   "body": "74% go, 5% bust. Chest-high (2-3 ft). Cross wind (11mph). 6hr drive (310mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-343e40e785.html"
+  },
+  {
+   "title": "It's on: Narragansett Town Beach (RI) Sat (12/5)",
+   "body": "74% go, 5% bust. Waist-high (2-3 ft). Cross wind (10mph). 4.75hr drive (280mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-b293b83cc0.html"
+  },
+  {
+   "title": "It's on: [FLY OK] Rockaway Beach (NY) Sat (12/5)",
+   "body": "75% go, 5% bust. Waist-high (2-3 ft). Cross wind (9mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-6d610b1829.html"
   }
  ]
 }
