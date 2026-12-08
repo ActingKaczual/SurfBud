@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-03",
-   "title": "Worth a look: Narragansett Town Beach (RI) Thu-Sat (9/10-9/12)",
-   "at": "18:23"
-  },
-  {
-   "day": "2026-11-03",
-   "title": "It's on: Long Sands (ME) Thu-Fri (9/10-9/11)",
-   "at": "18:23"
-  },
-  {
    "day": "2026-11-04",
    "title": "Worth a look: Ditch Plains (NY) Thu-Mon (9/10-9/14)",
    "at": "18:36"
@@ -299,19 +289,19 @@
    "day": "2026-12-06",
    "title": "It's on: Long Sands (ME) Wed-Tue (9/30-10/6)",
    "at": "19:14"
+  },
+  {
+   "day": "2026-12-08",
+   "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Wed-Sat (9/30-10/3)",
+   "at": "07:38"
+  },
+  {
+   "day": "2026-12-08",
+   "title": "It's on: Long Sands (ME) Thu-Tue (10/1-10/6)",
+   "at": "07:38"
   }
  ],
  "queue": [
-  {
-   "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Wed-Sat (9/30-10/3)",
-   "body": "42% go, 5% bust. Knee-high (1-2 ft). Onshore wind (5-12mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-57cbe61467.html"
-  },
-  {
-   "title": "It's on: Long Sands (ME) Thu-Tue (10/1-10/6)",
-   "body": "58% go, 5% bust. Waist-high (1-2 ft). Onshore wind (6-16mph). 6.5hr drive (370mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-a6f7798e84.html"
-  },
   {
    "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Thu-Sat (10/1-10/3)",
    "body": "38% go, 5% bust. Knee-high (1-2 ft). Onshore wind (6-10mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
@@ -1481,6 +1471,21 @@
    "title": "Brewing: [FLY OK] Rockaway Beach (NY) Fri (12/11)",
    "body": "69% go, 6% bust. Waist-high (2-3 ft). Cross wind (11mph). 4.75hr drive (240mi) or fly: fares not configured. Speculative; will confirm or call off. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-91054ad90b.html"
+  },
+  {
+   "title": "Worth a look: Ditch Plains (NY) Tue-Wed (12/8-12/9)",
+   "body": "42% go, 5% bust. Waist-high (1-2 ft). Offshore wind (11-12mph). 6hr drive (310mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-f750ce96bb.html"
+  },
+  {
+   "title": "Worth a look: Narragansett Town Beach (RI) Tue-Wed (12/8-12/9)",
+   "body": "41% go, 5% bust. Waist-high (1-2 ft). Cross wind (8mph). 4.75hr drive (280mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-855292a05a.html"
+  },
+  {
+   "title": "It's on: Long Sands (ME) Tue (12/8)",
+   "body": "99% go, 5% bust. Waist-high (2-3 ft). Offshore wind (10mph). 6.5hr drive (370mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-b32769ac05.html"
   }
  ]
 }
