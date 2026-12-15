@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-10",
-   "title": "Worth a look: Narragansett Town Beach (RI) Sat-Mon (9/12-9/14)",
-   "at": "18:39"
-  },
-  {
-   "day": "2026-11-10",
-   "title": "Worth a look: Ditch Plains (NY) Sun-Mon (9/13-9/14)",
-   "at": "18:39"
-  },
-  {
    "day": "2026-11-11",
    "title": "Worth a look: Narragansett Town Beach (RI) Sun-Mon (9/13-9/14)",
    "at": "18:39"
@@ -299,19 +289,19 @@
    "day": "2026-12-14",
    "title": "It's on: [LAKE] Lake Ontario  Sodus (NY) Mon (10/5)",
    "at": "09:57"
+  },
+  {
+   "day": "2026-12-15",
+   "title": "Week ahead: both fronts",
+   "at": "08:35"
+  },
+  {
+   "day": "2026-12-15",
+   "title": "It's on: Long Sands (ME) Sun-Tue (10/4-10/6)",
+   "at": "08:35"
   }
  ],
  "queue": [
-  {
-   "title": "Week ahead: both fronts",
-   "body": "Long Sands: good Tue-Tue, solid bet (5% bust)\nLong Sands: good Wed-Tue, solid bet (5% bust)\nLong Sands: good Thu-Tue, solid bet (5% bust)\nLong Sands: good Fri-Tue, solid bet (5% bust)\nLong Sands: good Sat-Tue, solid bet (5% bust)\nLake Ontario \u00b7 Sodus: good Mon, likely holds (32% bust)",
-   "click": "https://actingkaczual.github.io/SurfBud"
-  },
-  {
-   "title": "It's on: Long Sands (ME) Sun-Tue (10/4-10/6)",
-   "body": "46% go, 5% bust. Knee-high (1-2 ft). Offshore wind (6-14mph). 6.5hr drive (370mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-764aee4807.html"
-  },
   {
    "title": "It's on: Long Sands (ME) Mon-Tue (10/5-10/6)",
    "body": "55% go, 5% bust. Chest-high (3-4 ft). Offshore wind (10-15mph). 6.5hr drive (370mi). Tap for digest.",
@@ -1561,6 +1551,11 @@
    "title": "Drop everything: [FLY OK] Rockaway Beach (NY) Wed-Tue (12/16-12/22)",
    "body": "77% go, 5% bust. Overhead (5-6 ft). Cross wind (6-16mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-03a6f15ddd.html"
+  },
+  {
+   "title": "It's on: [LAKE] Lake Ontario  Fair Haven (NY) Wed (12/16)",
+   "body": "60% go, 32% bust. Onshore wind (18mph). Window 9am-7pm. 1.5hr drive (65mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-ede9e288e6.html"
   }
  ]
 }
