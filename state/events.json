@@ -5677,7 +5677,7 @@
   "day_grades": [
    {
     "date": "2026-12-15",
-    "grade": "good"
+    "grade": "fair"
    },
    {
     "date": "2026-12-16",
@@ -5713,23 +5713,23 @@
   "drive_hours": 6.0,
   "drive_miles": 310,
   "first_day": "2026-12-15",
-  "fit": 63,
+  "fit": 66,
   "front": "ocean",
   "grade": "good",
-  "h_m": 2.776923076923077,
+  "h_m": 2.730769230769231,
   "key": "ocean:Ditch Plains, Montauk:2026-12-15",
   "last_day": "2026-12-22",
-  "p_s": 12.05,
+  "p_s": 11.930769230769231,
   "region": "NY",
-  "score_raw": 74,
-  "score_travel_adj": 12.4,
+  "score_raw": 72,
+  "score_travel_adj": 12.1,
   "spot_notes": "Tier 1. Cobble bottom, long mellow lines, longboard culture. September is the month. Crowds real but acceptable.\n",
   "state": "CONFIRMED",
-  "summary": "Ditch Plains, Montauk \u00b7 2026-12-15 to 2026-12-22 \u00b7 GOOD \u00b7 fit 63% \u00b7 bust 5% \u00b7 2.8m @ 12s",
+  "summary": "Ditch Plains, Montauk \u00b7 2026-12-15 to 2026-12-22 \u00b7 GOOD \u00b7 fit 66% \u00b7 bust 5% \u00b7 2.7m @ 12s",
   "travel": "drive",
-  "wind_hi": 33.6,
-  "wind_label": "cross",
-  "wind_lo": 4.1
+  "wind_hi": 30.9,
+  "wind_label": "offshore",
+  "wind_lo": 7.0
  },
  "ocean:Ditch Plains, Montauk:2026-12-16": {
   "best_spot": "Ditch Plains, Montauk",
@@ -15176,7 +15176,7 @@
   "day_grades": [
    {
     "date": "2026-12-15",
-    "grade": "good"
+    "grade": "fair"
    },
    {
     "date": "2026-12-16",
@@ -15196,10 +15196,14 @@
    },
    {
     "date": "2026-12-20",
-    "grade": "fair"
+    "grade": "good"
    },
    {
     "date": "2026-12-21",
+    "grade": "good"
+   },
+   {
+    "date": "2026-12-22",
     "grade": "good"
    }
   ],
@@ -15208,23 +15212,23 @@
   "drive_hours": 4.75,
   "drive_miles": 280,
   "first_day": "2026-12-15",
-  "fit": 68,
+  "fit": 76,
   "front": "ocean",
   "grade": "good",
   "h_m": 2.636923076923077,
   "key": "ocean:Narragansett Town Beach:2026-12-15",
-  "last_day": "2026-12-21",
-  "p_s": 12.073076923076922,
+  "last_day": "2026-12-22",
+  "p_s": 11.934615384615386,
   "region": "RI",
-  "score_raw": 80,
-  "score_travel_adj": 16.9,
+  "score_raw": 85,
+  "score_travel_adj": 17.9,
   "spot_notes": "Tier 1. Sand bottom, longboard-friendly. Check Matunuck same strike, 15 min west, handles more size and quieter.\n",
   "state": "CONFIRMED",
-  "summary": "Narragansett Town Beach \u00b7 2026-12-15 to 2026-12-21 \u00b7 GOOD \u00b7 fit 68% \u00b7 bust 5% \u00b7 2.6m @ 12s",
+  "summary": "Narragansett Town Beach \u00b7 2026-12-15 to 2026-12-22 \u00b7 GOOD \u00b7 fit 76% \u00b7 bust 5% \u00b7 2.6m @ 12s",
   "travel": "drive",
-  "wind_hi": 21.9,
-  "wind_label": "cross",
-  "wind_lo": 3.7
+  "wind_hi": 21.0,
+  "wind_label": "offshore",
+  "wind_lo": 6.1
  },
  "ocean:Narragansett Town Beach:2026-12-16": {
   "best_spot": "Narragansett Town Beach",
@@ -20609,7 +20613,7 @@
    },
    {
     "date": "2026-12-19",
-    "grade": "epic"
+    "grade": "good"
    },
    {
     "date": "2026-12-20",
@@ -20621,6 +20625,10 @@
    },
    {
     "date": "2026-12-22",
+    "grade": "good"
+   },
+   {
+    "date": "2026-12-23",
     "grade": "fair"
    }
   ],
@@ -20628,25 +20636,25 @@
   "digest_url": "https://actingkaczual.github.io/SurfBud/event-b0c6b9224e.html",
   "drive_hours": 4.75,
   "drive_miles": 240,
-  "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202026-12-14%20through%202026-12-23",
+  "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202026-12-14%20through%202026-12-24",
   "first_day": "2026-12-15",
-  "fit": 78,
+  "fit": 80,
   "front": "ocean",
-  "grade": "epic",
-  "h_m": 2.5,
+  "grade": "good",
+  "h_m": 2.4784615384615383,
   "key": "ocean:Rockaway Beach (90th St peaks):2026-12-15",
-  "last_day": "2026-12-22",
-  "p_s": 11.738461538461538,
+  "last_day": "2026-12-23",
+  "p_s": 11.680769230769231,
   "region": "NY",
-  "score_raw": 82,
-  "score_travel_adj": 17.5,
+  "score_raw": 86,
+  "score_travel_adj": 18.2,
   "spot_notes": "The ITH-JFK play: daily Delta nonstop, ~3hr door to sand, faster than driving. Regional jet means NO longboard in the hold; carry rubber, rent or stash a board (Boarders / Locals, 90th St). Punchy jetty peaks, best on S swell with N wind, fall hurricane season aligns with warm water. Fair day here can beat a good day 6 hrs away.\n",
   "state": "CONFIRMED",
-  "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-15 to 2026-12-22 \u00b7 EPIC \u00b7 fit 78% \u00b7 bust 5% \u00b7 2.5m @ 12s",
+  "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-15 to 2026-12-23 \u00b7 GOOD \u00b7 fit 80% \u00b7 bust 5% \u00b7 2.5m @ 12s",
   "travel": "fly_or_drive",
-  "wind_hi": 17.3,
-  "wind_label": "cross",
-  "wind_lo": 3.5
+  "wind_hi": 17.1,
+  "wind_label": "offshore",
+  "wind_lo": 5.3
  },
  "ocean:Rockaway Beach (90th St peaks):2026-12-16": {
   "best_spot": "Rockaway Beach (90th St peaks)",
