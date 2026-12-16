@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-11",
-   "title": "Worth a look: Narragansett Town Beach (RI) Sun-Mon (9/13-9/14)",
-   "at": "18:39"
-  },
-  {
-   "day": "2026-11-11",
-   "title": "Worth a look: Ditch Plains (NY) Mon (9/14)",
-   "at": "18:39"
-  },
-  {
    "day": "2026-11-12",
    "title": "Worth a look: Narragansett Town Beach (RI) Mon (9/14)",
    "at": "18:52"
@@ -299,19 +289,19 @@
    "day": "2026-12-15",
    "title": "It's on: Long Sands (ME) Sun-Tue (10/4-10/6)",
    "at": "08:35"
+  },
+  {
+   "day": "2026-12-16",
+   "title": "It's on: Long Sands (ME) Mon-Tue (10/5-10/6)",
+   "at": "09:48"
+  },
+  {
+   "day": "2026-12-16",
+   "title": "Worth a look: Long Sands (ME) Tue (10/6)",
+   "at": "09:48"
   }
  ],
  "queue": [
-  {
-   "title": "It's on: Long Sands (ME) Mon-Tue (10/5-10/6)",
-   "body": "55% go, 5% bust. Chest-high (3-4 ft). Offshore wind (10-15mph). 6.5hr drive (370mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-ca666ead0b.html"
-  },
-  {
-   "title": "Worth a look: Long Sands (ME) Tue (10/6)",
-   "body": "35% go, 5% bust. Waist-high (1-2 ft). Offshore wind (13mph). 6.5hr drive (370mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-3444f383ca.html"
-  },
   {
    "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Tue (10/6)",
    "body": "30% go, 5% bust. Knee-high (1-1 ft). Cross wind (12mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",

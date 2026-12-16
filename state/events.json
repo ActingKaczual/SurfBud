@@ -562,7 +562,7 @@
   "spot_notes": "east end wind event",
   "state": "CONFIRMED",
   "summary": "Lake wind event \u00b7 Fair Haven \u00b7 2026-12-16 to 2026-12-16 \u00b7 GOOD \u00b7 bust 20%",
-  "tod_window": "9am-7pm",
+  "tod_window": "8am-7pm",
   "travel": "drive",
   "wind_hi": null,
   "wind_label": "onshore",
@@ -1642,7 +1642,7 @@
   "spot_notes": "east end wind event",
   "state": "CONFIRMED",
   "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-16 to 2026-12-16 \u00b7 FAIR \u00b7 bust 20%",
-  "tod_window": "11am-7pm",
+  "tod_window": "9am-7pm",
   "travel": "drive",
   "wind_hi": null,
   "wind_label": "onshore",
@@ -5788,6 +5788,14 @@
    {
     "date": "2026-12-20",
     "grade": "good"
+   },
+   {
+    "date": "2026-12-21",
+    "grade": "fair"
+   },
+   {
+    "date": "2026-12-22",
+    "grade": "fair"
    }
   ],
   "dest_airport": null,
@@ -5795,23 +5803,23 @@
   "drive_hours": 6.0,
   "drive_miles": 310,
   "first_day": "2026-12-16",
-  "fit": 83,
+  "fit": 70,
   "front": "ocean",
   "grade": "good",
-  "h_m": 1.6123076923076924,
+  "h_m": 1.833846153846154,
   "key": "ocean:Ditch Plains, Montauk:2026-12-16",
-  "last_day": "2026-12-20",
-  "p_s": 9.080769230769231,
+  "last_day": "2026-12-22",
+  "p_s": 10.003846153846155,
   "region": "NY",
-  "score_raw": 85,
-  "score_travel_adj": 14.3,
+  "score_raw": 76,
+  "score_travel_adj": 12.8,
   "spot_notes": "Tier 1. Cobble bottom, long mellow lines, longboard culture. September is the month. Crowds real but acceptable.\n",
   "state": "CONFIRMED",
-  "summary": "Ditch Plains, Montauk \u00b7 2026-12-16 to 2026-12-20 \u00b7 GOOD \u00b7 fit 83% \u00b7 bust 5% \u00b7 1.6m @ 9s",
+  "summary": "Ditch Plains, Montauk \u00b7 2026-12-16 to 2026-12-22 \u00b7 GOOD \u00b7 fit 70% \u00b7 bust 5% \u00b7 1.8m @ 10s",
   "travel": "drive",
-  "wind_hi": 18.8,
-  "wind_label": "cross",
-  "wind_lo": 9.2
+  "wind_hi": 16.3,
+  "wind_label": "offshore",
+  "wind_lo": 8.9
  },
  "ocean:Ditch Plains, Montauk:2026-12-22": {
   "best_spot": "Ditch Plains, Montauk",
@@ -11051,7 +11059,7 @@
   "day_grades": [
    {
     "date": "2026-12-16",
-    "grade": "fair"
+    "grade": "good"
    },
    {
     "date": "2026-12-17",
@@ -11079,15 +11087,7 @@
    },
    {
     "date": "2026-12-23",
-    "grade": "fair"
-   },
-   {
-    "date": "2026-12-24",
     "grade": "good"
-   },
-   {
-    "date": "2026-12-25",
-    "grade": "fair"
    }
   ],
   "dest_airport": null,
@@ -11095,23 +11095,23 @@
   "drive_hours": 6.5,
   "drive_miles": 370,
   "first_day": "2026-12-16",
-  "fit": 84,
+  "fit": 97,
   "front": "ocean",
   "grade": "good",
-  "h_m": 1.8215384615384616,
+  "h_m": 1.7999999999999998,
   "key": "ocean:Long Sands, York ME:2026-12-16",
-  "last_day": "2026-12-25",
-  "p_s": 10.96923076923077,
+  "last_day": "2026-12-23",
+  "p_s": 10.899999999999999,
   "region": "ME",
-  "score_raw": 87,
-  "score_travel_adj": 13.5,
+  "score_raw": 91,
+  "score_travel_adj": 14.1,
   "spot_notes": "Tier 2, Sept-Oct window. Uncrowded mellow beachbreak, Maine crash contacts available.\n",
   "state": "CONFIRMED",
-  "summary": "Long Sands, York ME \u00b7 2026-12-16 to 2026-12-25 \u00b7 GOOD \u00b7 fit 84% \u00b7 bust 5% \u00b7 1.8m @ 11s",
+  "summary": "Long Sands, York ME \u00b7 2026-12-16 to 2026-12-23 \u00b7 GOOD \u00b7 fit 97% \u00b7 bust 5% \u00b7 1.8m @ 11s",
   "travel": "drive",
-  "wind_hi": 14.4,
+  "wind_hi": 11.4,
   "wind_label": "light",
-  "wind_lo": 4.3
+  "wind_lo": 5.3
  },
  "ocean:Long Sands, York ME:2026-12-22": {
   "best_spot": "Long Sands, York ME",
@@ -15365,10 +15365,6 @@
    {
     "date": "2026-12-22",
     "grade": "good"
-   },
-   {
-    "date": "2026-12-23",
-    "grade": "fair"
    }
   ],
   "dest_airport": null,
@@ -15376,23 +15372,23 @@
   "drive_hours": 4.75,
   "drive_miles": 280,
   "first_day": "2026-12-16",
-  "fit": 76,
+  "fit": 79,
   "front": "ocean",
   "grade": "good",
-  "h_m": 1.7415384615384615,
+  "h_m": 1.82,
   "key": "ocean:Narragansett Town Beach:2026-12-16",
-  "last_day": "2026-12-23",
-  "p_s": 10.846153846153847,
+  "last_day": "2026-12-22",
+  "p_s": 10.915384615384616,
   "region": "RI",
-  "score_raw": 85,
-  "score_travel_adj": 17.9,
+  "score_raw": 87,
+  "score_travel_adj": 18.5,
   "spot_notes": "Tier 1. Sand bottom, longboard-friendly. Check Matunuck same strike, 15 min west, handles more size and quieter.\n",
   "state": "CONFIRMED",
-  "summary": "Narragansett Town Beach \u00b7 2026-12-16 to 2026-12-23 \u00b7 GOOD \u00b7 fit 76% \u00b7 bust 5% \u00b7 1.7m @ 11s",
+  "summary": "Narragansett Town Beach \u00b7 2026-12-16 to 2026-12-22 \u00b7 GOOD \u00b7 fit 79% \u00b7 bust 5% \u00b7 1.8m @ 11s",
   "travel": "drive",
-  "wind_hi": 16.5,
-  "wind_label": "cross",
-  "wind_lo": 6.6
+  "wind_hi": 12.5,
+  "wind_label": "offshore",
+  "wind_lo": 7.8
  },
  "ocean:Rockaway Beach (90th St peaks):2026-07-07": {
   "best_spot": "Rockaway Beach (90th St peaks)",
@@ -20822,20 +20818,20 @@
   "fit": 84,
   "front": "ocean",
   "grade": "epic",
-  "h_m": 1.6338461538461537,
+  "h_m": 1.646153846153846,
   "key": "ocean:Rockaway Beach (90th St peaks):2026-12-16",
   "last_day": "2026-12-23",
-  "p_s": 10.488461538461538,
+  "p_s": 10.592307692307692,
   "region": "NY",
   "score_raw": 88,
   "score_travel_adj": 18.7,
   "spot_notes": "The ITH-JFK play: daily Delta nonstop, ~3hr door to sand, faster than driving. Regional jet means NO longboard in the hold; carry rubber, rent or stash a board (Boarders / Locals, 90th St). Punchy jetty peaks, best on S swell with N wind, fall hurricane season aligns with warm water. Fair day here can beat a good day 6 hrs away.\n",
   "state": "CONFIRMED",
-  "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-16 to 2026-12-23 \u00b7 EPIC \u00b7 fit 84% \u00b7 bust 5% \u00b7 1.6m @ 10s",
+  "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-16 to 2026-12-23 \u00b7 EPIC \u00b7 fit 84% \u00b7 bust 5% \u00b7 1.6m @ 11s",
   "travel": "fly_or_drive",
-  "wind_hi": 18.6,
-  "wind_label": "light",
-  "wind_lo": 5.0
+  "wind_hi": 19.9,
+  "wind_label": "cross",
+  "wind_lo": 5.1
  },
  "ocean:SD longboard belt (Tourmaline/San-O):2026-11-18": {
   "best_spot": "SD longboard belt (Tourmaline/San-O)",
