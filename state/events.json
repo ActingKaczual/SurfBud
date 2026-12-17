@@ -560,7 +560,7 @@
   "last_day": "2026-12-16",
   "region": "NY",
   "spot_notes": "east end wind event",
-  "state": "CONFIRMED",
+  "state": "PAST",
   "summary": "Lake wind event \u00b7 Fair Haven \u00b7 2026-12-16 to 2026-12-16 \u00b7 GOOD \u00b7 bust 20%",
   "tod_window": "9am-7pm",
   "travel": "drive",
@@ -1640,7 +1640,7 @@
   "last_day": "2026-12-16",
   "region": "NY",
   "spot_notes": "east end wind event",
-  "state": "CONFIRMED",
+  "state": "PAST",
   "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-16 to 2026-12-16 \u00b7 FAIR \u00b7 bust 20%",
   "tod_window": "9am-7pm",
   "travel": "drive",
@@ -1681,7 +1681,7 @@
  },
  "lake:Sodus:2026-12-20": {
   "best_spot": "Lake Ontario \u00b7 Sodus",
-  "bust": 68,
+  "bust": 56,
   "class": "lake_wind",
   "created": "2026-12-16",
   "day_grades": [
@@ -1702,7 +1702,7 @@
   "region": "NY",
   "spot_notes": "east end wind event",
   "state": "WHISPER",
-  "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-20 to 2026-12-20 \u00b7 FAIR \u00b7 bust 68%",
+  "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-20 to 2026-12-20 \u00b7 FAIR \u00b7 bust 56%",
   "tod_window": "12pm-7pm",
   "travel": "drive",
   "wind_hi": null,
@@ -15407,6 +15407,44 @@
   "wind_hi": 15.0,
   "wind_label": "cross",
   "wind_lo": 6.4
+ },
+ "ocean:Narragansett Town Beach:2026-12-24": {
+  "best_spot": "Narragansett Town Beach",
+  "bust": 30,
+  "class": "noreaster",
+  "created": "2026-12-17",
+  "day_grades": [
+   {
+    "date": "2026-12-24",
+    "grade": "fair"
+   },
+   {
+    "date": "2026-12-25",
+    "grade": "fair"
+   }
+  ],
+  "dest_airport": null,
+  "digest_url": "https://actingkaczual.github.io/SurfBud/event-ca39c3e461.html",
+  "drive_hours": 4.75,
+  "drive_miles": 280,
+  "first_day": "2026-12-24",
+  "fit": 54,
+  "front": "ocean",
+  "grade": "fair",
+  "h_m": 0.6446153846153847,
+  "key": "ocean:Narragansett Town Beach:2026-12-24",
+  "last_day": "2026-12-25",
+  "p_s": 4.292307692307692,
+  "region": "RI",
+  "score_raw": 51,
+  "score_travel_adj": 10.7,
+  "spot_notes": "Tier 1. Sand bottom, longboard-friendly. Check Matunuck same strike, 15 min west, handles more size and quieter.\n",
+  "state": "WHISPER",
+  "summary": "Narragansett Town Beach \u00b7 2026-12-24 to 2026-12-25 \u00b7 FAIR \u00b7 fit 54% \u00b7 bust 30% \u00b7 0.6m @ 4s",
+  "travel": "drive",
+  "wind_hi": 20.7,
+  "wind_label": "cross",
+  "wind_lo": 16.6
  },
  "ocean:Rockaway Beach (90th St peaks):2026-07-07": {
   "best_spot": "Rockaway Beach (90th St peaks)",
