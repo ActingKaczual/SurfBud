@@ -1498,3 +1498,11 @@
 2026-12-21 01:11  PAST ocean:Ditch Plains, Montauk:2026-12-19
 2026-12-21 01:11  PAST ocean:Ditch Plains, Montauk:2026-12-20
 2026-12-21 01:11  PAST ocean:Rockaway Beach (90th St peaks):2026-12-20
+2026-12-21 20:11  NEW CONFIRMED ocean:Ditch Plains, Montauk:2026-12-21 grade=fair bust=5%
+2026-12-21 20:12  NEW CONFIRMED ocean:Narragansett Town Beach:2026-12-22 grade=fair bust=5%
+2026-12-21 20:12  DOWNGRADE CONFIRMED ocean:Narragansett Town Beach:2026-12-25 grade=fair bust=12%
+2026-12-21 20:12  NEW CONFIRMED ocean:Long Sands, York ME:2026-12-21 grade=good bust=5%
+2026-12-21 20:12  ADVANCE CONFIRMED ocean:Long Sands, York ME:2026-12-25 grade=good bust=12%
+2026-12-21 20:12  NEW CONFIRMED ocean:Rockaway Beach (90th St peaks):2026-12-21 grade=fair bust=5%
+2026-12-21 20:12  ADVANCE HEADS_UP ocean:Rockaway Beach (90th St peaks):2026-12-26 grade=good bust=18%
+2026-12-21 20:12  NEW WHISPER lake:Sodus:2026-12-25 grade=fair bust=68%
