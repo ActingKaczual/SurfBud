@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-18",
-   "title": "Worth a look: Long Sands (ME) Sat-Tue (9/19-9/22)",
-   "at": "19:22"
-  },
-  {
-   "day": "2026-11-18",
-   "title": "Worth a look: Ditch Plains (NY) Mon (9/21)",
-   "at": "19:22"
-  },
-  {
    "day": "2026-11-19",
    "title": "Worth a look: Narragansett Town Beach (RI) Mon (9/21)",
    "at": "19:28"
@@ -299,19 +289,19 @@
    "day": "2026-12-22",
    "title": "It's on: Long Sands (ME) Sun-Wed (10/11-10/14)",
    "at": "17:57"
+  },
+  {
+   "day": "2026-12-23",
+   "title": "It's on: Ditch Plains (NY) Mon-Wed (10/12-10/14)",
+   "at": "17:52"
+  },
+  {
+   "day": "2026-12-23",
+   "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Mon-Wed (10/12-10/14)",
+   "at": "17:52"
   }
  ],
  "queue": [
-  {
-   "title": "It's on: Ditch Plains (NY) Mon-Wed (10/12-10/14)",
-   "body": "48% go, 5% bust. Head-high (4-5 ft). Onshore wind (15-22mph). 6hr drive (310mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-fb8105bbf3.html"
-  },
-  {
-   "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Mon-Wed (10/12-10/14)",
-   "body": "52% go, 5% bust. Head-high (4-5 ft). Onshore wind (9-12mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-c7440eb4c7.html"
-  },
   {
    "title": "Week ahead: both fronts",
    "body": "Long Sands: good Sun-Wed, solid bet (5% bust)\nDitch Plains: fair Mon-Tue, solid bet (5% bust)\nLong Sands: good Mon-Wed, solid bet (6% bust)\nNarragansett Town Beach: good Mon-Wed, solid bet (5% bust)\nRockaway Beach: fair Mon-Wed, solid bet (5% bust)\nLake Ontario \u00b7 Sodus: fair Tue, coin flip (56% bust)",
@@ -1686,6 +1676,11 @@
    "title": "Brewing: [LAKE] Lake Ontario  Sodus (NY) Thu-Fri (12/24-12/25)",
    "body": "60% go, 44% bust. Onshore wind (18mph). Window 12pm-7pm. 1.75hr drive (80mi). Speculative; will confirm or call off. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-ec2108e56b.html"
+  },
+  {
+   "title": "Worth a look: Long Sands (ME) Wed (12/23)",
+   "body": "55% go, 5% bust. Knee-high (1-2 ft). Cross wind (10mph). 6.5hr drive (370mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-a85931c0a7.html"
   }
  ]
 }
