@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-19",
-   "title": "Worth a look: Narragansett Town Beach (RI) Mon (9/21)",
-   "at": "19:28"
-  },
-  {
-   "day": "2026-11-19",
-   "title": "Worth a look: Long Sands (ME) Mon (9/21)",
-   "at": "19:28"
-  },
-  {
    "day": "2026-11-20",
    "title": "Week ahead: both fronts",
    "at": "19:04"
@@ -299,19 +289,19 @@
    "day": "2026-12-23",
    "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Mon-Wed (10/12-10/14)",
    "at": "17:52"
+  },
+  {
+   "day": "2026-12-24",
+   "title": "Week ahead: both fronts",
+   "at": "17:41"
+  },
+  {
+   "day": "2026-12-24",
+   "title": "It's on: Long Sands (ME) Mon (10/12)",
+   "at": "17:41"
   }
  ],
  "queue": [
-  {
-   "title": "Week ahead: both fronts",
-   "body": "Long Sands: good Sun-Wed, solid bet (5% bust)\nDitch Plains: fair Mon-Tue, solid bet (5% bust)\nLong Sands: good Mon-Wed, solid bet (6% bust)\nNarragansett Town Beach: good Mon-Wed, solid bet (5% bust)\nRockaway Beach: fair Mon-Wed, solid bet (5% bust)\nLake Ontario \u00b7 Sodus: fair Tue, coin flip (56% bust)",
-   "click": "https://actingkaczual.github.io/SurfBud"
-  },
-  {
-   "title": "It's on: Long Sands (ME) Mon (10/12)",
-   "body": "75% go, 5% bust. Waist-high (2-3 ft). Light wind (5mph). 6.5hr drive (370mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-605521763a.html"
-  },
   {
    "title": "Brewing: Long Sands (ME) Wed-Thu (10/14-10/15)",
    "body": "51% go, 5% bust. Chest-high (3-4 ft). Cross wind (4-11mph). 6.5hr drive (370mi). Speculative; will confirm or call off. Tap for digest.",
@@ -1686,6 +1676,11 @@
    "title": "Brewing: Long Sands (ME) Tue-Fri (12/29-1/1)",
    "body": "85% go, 18% bust. Overhead (5-6 ft). Offshore wind (8-19mph). 6.5hr drive (370mi). Speculative; will confirm or call off. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-a823c93e6c.html"
+  },
+  {
+   "title": "It's on: [FLY OK] Rockaway Beach (NY) Sat-Sat (12/26-1/2)",
+   "body": "74% go, 5% bust. Head-high (3-4 ft). Cross wind (4-19mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-0f6e2a3dc9.html"
   }
  ]
 }

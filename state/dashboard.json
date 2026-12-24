@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-24T02:30",
+ "updated": "2026-12-24T17:41",
  "active": [
+  {
+   "best_spot": "Lake Ontario \u00b7 Fair Haven",
+   "briefing": null,
+   "bust": 32,
+   "class": "lake_wind",
+   "created": "2026-12-24",
+   "day_grades": [
+    {
+     "date": "2026-12-25",
+     "grade": "fair"
+    }
+   ],
+   "digest_url": "https://actingkaczual.github.io/SurfBud/event-231ad5aac3.html",
+   "drive_hours": 1.5,
+   "drive_miles": 65,
+   "first_day": "2026-12-25",
+   "fit": 60,
+   "front": "lake",
+   "grade": "fair",
+   "key": "lake:Fair Haven:2026-12-25",
+   "last_day": "2026-12-25",
+   "region": "NY",
+   "spot_notes": "east end wind event",
+   "state": "CONFIRMED",
+   "summary": "Lake wind event \u00b7 Fair Haven \u00b7 2026-12-25 to 2026-12-25 \u00b7 FAIR \u00b7 bust 32%",
+   "tod_window": "10am-7pm",
+   "travel": "drive",
+   "wind_hi": null,
+   "wind_label": "onshore",
+   "wind_lo": 18
+  },
+  {
+   "best_spot": "Lake Ontario \u00b7 Oswego east",
+   "briefing": null,
+   "bust": 32,
+   "class": "lake_wind",
+   "created": "2026-12-24",
+   "day_grades": [
+    {
+     "date": "2026-12-25",
+     "grade": "fair"
+    }
+   ],
+   "digest_url": "https://actingkaczual.github.io/SurfBud/event-a7b1ef3cfa.html",
+   "drive_hours": 1.25,
+   "drive_miles": 60,
+   "first_day": "2026-12-25",
+   "fit": 60,
+   "front": "lake",
+   "grade": "fair",
+   "key": "lake:Oswego east:2026-12-25",
+   "last_day": "2026-12-25",
+   "region": "NY",
+   "spot_notes": "east end wind event",
+   "state": "CONFIRMED",
+   "summary": "Lake wind event \u00b7 Oswego east \u00b7 2026-12-25 to 2026-12-25 \u00b7 FAIR \u00b7 bust 32%",
+   "tod_window": "2pm-7pm",
+   "travel": "drive",
+   "wind_hi": null,
+   "wind_label": "onshore",
+   "wind_lo": 18
+  },
   {
    "best_spot": "Lake Ontario \u00b7 Sodus",
    "briefing": null,
@@ -84,11 +146,11 @@
     },
     {
      "date": "2026-12-27",
-     "grade": "good"
+     "grade": "fair"
     },
     {
      "date": "2026-12-28",
-     "grade": "fair"
+     "grade": "good"
     },
     {
      "date": "2026-12-29",
@@ -104,23 +166,23 @@
    "drive_hours": 6.0,
    "drive_miles": 310,
    "first_day": "2026-12-25",
-   "fit": 51,
+   "fit": 54,
    "front": "ocean",
    "grade": "good",
-   "h_m": 2.8784615384615386,
+   "h_m": 2.683076923076923,
    "key": "ocean:Ditch Plains, Montauk:2026-12-25",
    "last_day": "2026-12-30",
-   "p_s": 12.55,
+   "p_s": 12.311538461538463,
    "region": "NY",
    "score_raw": 68,
-   "score_travel_adj": 11.4,
+   "score_travel_adj": 11.5,
    "spot_notes": "Tier 1. Cobble bottom, long mellow lines, longboard culture. September is the month. Crowds real but acceptable.\n",
    "state": "CONFIRMED",
-   "summary": "Ditch Plains, Montauk \u00b7 2026-12-25 to 2026-12-30 \u00b7 GOOD \u00b7 fit 51% \u00b7 bust 5% \u00b7 2.9m @ 13s",
+   "summary": "Ditch Plains, Montauk \u00b7 2026-12-25 to 2026-12-30 \u00b7 GOOD \u00b7 fit 54% \u00b7 bust 5% \u00b7 2.7m @ 12s",
    "travel": "drive",
-   "wind_hi": 39.7,
+   "wind_hi": 34.9,
    "wind_label": "offshore",
-   "wind_lo": 11.3
+   "wind_lo": 10.6
   },
   {
    "best_spot": "Ditch Plains, Montauk",
@@ -255,6 +317,30 @@
     {
      "date": "2026-12-27",
      "grade": "good"
+    },
+    {
+     "date": "2026-12-28",
+     "grade": "fair"
+    },
+    {
+     "date": "2026-12-29",
+     "grade": "good"
+    },
+    {
+     "date": "2026-12-30",
+     "grade": "good"
+    },
+    {
+     "date": "2026-12-31",
+     "grade": "good"
+    },
+    {
+     "date": "2027-01-01",
+     "grade": "epic"
+    },
+    {
+     "date": "2027-01-02",
+     "grade": "good"
     }
    ],
    "dest_airport": null,
@@ -262,26 +348,27 @@
    "drive_hours": 6.5,
    "drive_miles": 370,
    "first_day": "2026-12-25",
-   "fit": 71,
+   "fit": 74,
    "front": "ocean",
-   "grade": "good",
-   "h_m": 3.0984615384615384,
+   "grade": "epic",
+   "h_m": 2.913846153846154,
    "key": "ocean:Long Sands, York ME:2026-12-25",
-   "last_day": "2026-12-27",
-   "p_s": 11.86923076923077,
+   "last_day": "2027-01-02",
+   "p_s": 11.623076923076923,
    "region": "ME",
-   "score_raw": 74,
-   "score_travel_adj": 11.4,
+   "score_raw": 81,
+   "score_travel_adj": 12.5,
    "spot_notes": "Tier 2, Sept-Oct window. Uncrowded mellow beachbreak, Maine crash contacts available.\n",
    "state": "CONFIRMED",
-   "summary": "Long Sands, York ME \u00b7 2026-12-25 to 2026-12-27 \u00b7 GOOD \u00b7 fit 71% \u00b7 bust 5% \u00b7 3.1m @ 12s",
+   "summary": "Long Sands, York ME \u00b7 2026-12-25 to 2027-01-02 \u00b7 EPIC \u00b7 fit 74% \u00b7 bust 5% \u00b7 2.9m @ 12s",
    "travel": "drive",
-   "wind_hi": 14.0,
-   "wind_label": "cross",
-   "wind_lo": 6.5
+   "wind_hi": 18.6,
+   "wind_label": "offshore",
+   "wind_lo": 2.9
   },
   {
    "best_spot": "Long Sands, York ME",
+   "briefing": null,
    "bust": 18,
    "class": "noreaster",
    "created": "2026-12-23",
@@ -324,8 +411,7 @@
    "travel": "drive",
    "wind_hi": 19.0,
    "wind_label": "offshore",
-   "wind_lo": 7.9,
-   "briefing": null
+   "wind_lo": 7.9
   },
   {
    "best_spot": "Narragansett Town Beach",
@@ -374,11 +460,11 @@
    "day_grades": [
     {
      "date": "2026-12-25",
-     "grade": "fair"
+     "grade": "good"
     },
     {
      "date": "2026-12-26",
-     "grade": "fair"
+     "grade": "good"
     },
     {
      "date": "2026-12-27",
@@ -390,11 +476,11 @@
     },
     {
      "date": "2026-12-29",
-     "grade": "good"
+     "grade": "fair"
     },
     {
      "date": "2026-12-30",
-     "grade": "fair"
+     "grade": "good"
     },
     {
      "date": "2026-12-31",
@@ -406,23 +492,23 @@
    "drive_hours": 4.75,
    "drive_miles": 280,
    "first_day": "2026-12-25",
-   "fit": 54,
+   "fit": 64,
    "front": "ocean",
    "grade": "good",
-   "h_m": 2.775384615384615,
+   "h_m": 2.623076923076923,
    "key": "ocean:Narragansett Town Beach:2026-12-25",
    "last_day": "2026-12-31",
-   "p_s": 12.688461538461537,
+   "p_s": 12.423076923076923,
    "region": "RI",
-   "score_raw": 72,
-   "score_travel_adj": 15.3,
+   "score_raw": 79,
+   "score_travel_adj": 16.8,
    "spot_notes": "Tier 1. Sand bottom, longboard-friendly. Check Matunuck same strike, 15 min west, handles more size and quieter.\n",
    "state": "CONFIRMED",
-   "summary": "Narragansett Town Beach \u00b7 2026-12-25 to 2026-12-31 \u00b7 GOOD \u00b7 fit 54% \u00b7 bust 5% \u00b7 2.8m @ 13s",
+   "summary": "Narragansett Town Beach \u00b7 2026-12-25 to 2026-12-31 \u00b7 GOOD \u00b7 fit 64% \u00b7 bust 5% \u00b7 2.6m @ 12s",
    "travel": "drive",
-   "wind_hi": 25.4,
-   "wind_label": "offshore",
-   "wind_lo": 7.5
+   "wind_hi": 23.2,
+   "wind_label": "cross",
+   "wind_lo": 4.9
   },
   {
    "best_spot": "Narragansett Town Beach",
@@ -529,7 +615,7 @@
   {
    "best_spot": "Rockaway Beach (90th St peaks)",
    "briefing": null,
-   "bust": 12,
+   "bust": 5,
    "class": "noreaster",
    "created": "2026-12-20",
    "day_grades": [
@@ -543,7 +629,7 @@
     },
     {
      "date": "2026-12-28",
-     "grade": "good"
+     "grade": "fair"
     },
     {
      "date": "2026-12-29",
@@ -551,73 +637,58 @@
     },
     {
      "date": "2026-12-30",
-     "grade": "fair"
+     "grade": "good"
+    },
+    {
+     "date": "2026-12-31",
+     "grade": "good"
+    },
+    {
+     "date": "2027-01-01",
+     "grade": "good"
+    },
+    {
+     "date": "2027-01-02",
+     "grade": "good"
     }
    ],
    "dest_airport": "JFK",
    "digest_url": "https://actingkaczual.github.io/SurfBud/event-0f6e2a3dc9.html",
    "drive_hours": 4.75,
    "drive_miles": 240,
-   "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202026-12-25%20through%202026-12-31",
+   "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202026-12-25%20through%202027-01-03",
    "first_day": "2026-12-26",
-   "fit": 61,
+   "fit": 74,
    "front": "ocean",
    "grade": "good",
-   "h_m": 0.8676923076923077,
+   "h_m": 1.0507692307692307,
    "key": "ocean:Rockaway Beach (90th St peaks):2026-12-26",
-   "last_day": "2026-12-30",
-   "p_s": 10.100000000000001,
+   "last_day": "2027-01-02",
+   "p_s": 10.211538461538462,
    "region": "NY",
-   "score_raw": 73,
-   "score_travel_adj": 15.5,
+   "score_raw": 87,
+   "score_travel_adj": 18.4,
    "spot_notes": "The ITH-JFK play: daily Delta nonstop, ~3hr door to sand, faster than driving. Regional jet means NO longboard in the hold; carry rubber, rent or stash a board (Boarders / Locals, 90th St). Punchy jetty peaks, best on S swell with N wind, fall hurricane season aligns with warm water. Fair day here can beat a good day 6 hrs away.\n",
-   "state": "HEADS_UP",
-   "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-26 to 2026-12-30 \u00b7 GOOD \u00b7 fit 61% \u00b7 bust 12% \u00b7 0.9m @ 10s",
+   "state": "CONFIRMED",
+   "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-26 to 2027-01-02 \u00b7 GOOD \u00b7 fit 74% \u00b7 bust 5% \u00b7 1.1m @ 10s",
    "travel": "fly_or_drive",
-   "wind_hi": 17.3,
-   "wind_label": "onshore",
-   "wind_lo": 3.1
+   "wind_hi": 19.0,
+   "wind_label": "cross",
+   "wind_lo": 4.5
   },
   {
-   "key": "lake:Oswego east:2026-12-25",
+   "key": "lake:Fair Haven:2026-12-24",
    "class": "lake_wind",
    "front": "lake",
    "state": "CONFIRMED",
-   "first_day": "2026-12-25",
+   "first_day": "2026-12-24",
    "last_day": "2026-12-25",
    "created": "2026-12-24",
    "day_grades": [
     {
-     "date": "2026-12-25",
+     "date": "2026-12-24",
      "grade": "fair"
-    }
-   ],
-   "region": "NY",
-   "drive_hours": 1.25,
-   "drive_miles": 60,
-   "wind_lo": 18,
-   "wind_hi": null,
-   "wind_label": "onshore",
-   "tod_window": "11am-7pm",
-   "grade": "fair",
-   "bust": 32,
-   "fit": 60,
-   "best_spot": "Lake Ontario \u00b7 Oswego east",
-   "summary": "Lake wind event \u00b7 Oswego east \u00b7 2026-12-25 to 2026-12-25 \u00b7 FAIR \u00b7 bust 32%",
-   "travel": "drive",
-   "spot_notes": "east end wind event",
-   "briefing": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-a7b1ef3cfa.html"
-  },
-  {
-   "key": "lake:Fair Haven:2026-12-25",
-   "class": "lake_wind",
-   "front": "lake",
-   "state": "CONFIRMED",
-   "first_day": "2026-12-25",
-   "last_day": "2026-12-25",
-   "created": "2026-12-24",
-   "day_grades": [
+    },
     {
      "date": "2026-12-25",
      "grade": "fair"
@@ -629,16 +700,46 @@
    "wind_lo": 18,
    "wind_hi": null,
    "wind_label": "onshore",
-   "tod_window": "10am-7pm",
+   "tod_window": "11am-6pm",
    "grade": "fair",
-   "bust": 32,
+   "bust": 20,
    "fit": 60,
    "best_spot": "Lake Ontario \u00b7 Fair Haven",
-   "summary": "Lake wind event \u00b7 Fair Haven \u00b7 2026-12-25 to 2026-12-25 \u00b7 FAIR \u00b7 bust 32%",
+   "summary": "Lake wind event \u00b7 Fair Haven \u00b7 2026-12-24 to 2026-12-25 \u00b7 FAIR \u00b7 bust 20%",
    "travel": "drive",
    "spot_notes": "east end wind event",
    "briefing": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-231ad5aac3.html"
+   "digest_url": "https://actingkaczual.github.io/SurfBud/event-ab3528d1b5.html"
+  },
+  {
+   "key": "lake:Sodus:2026-12-28",
+   "class": "lake_wind",
+   "front": "lake",
+   "state": "WHISPER",
+   "first_day": "2026-12-28",
+   "last_day": "2026-12-28",
+   "created": "2026-12-24",
+   "day_grades": [
+    {
+     "date": "2026-12-28",
+     "grade": "fair"
+    }
+   ],
+   "region": "NY",
+   "drive_hours": 1.75,
+   "drive_miles": 80,
+   "wind_lo": 18,
+   "wind_hi": null,
+   "wind_label": "onshore",
+   "tod_window": "9am-7pm",
+   "grade": "fair",
+   "bust": 68,
+   "fit": 60,
+   "best_spot": "Lake Ontario \u00b7 Sodus",
+   "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-28 to 2026-12-28 \u00b7 FAIR \u00b7 bust 68%",
+   "travel": "drive",
+   "spot_notes": "east end wind event",
+   "digest_url": "https://actingkaczual.github.io/SurfBud/event-c6ab91173b.html"
   }
  ],
  "tropical": []
