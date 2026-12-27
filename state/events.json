@@ -2094,13 +2094,13 @@
  },
  "lake:Sodus:2026-12-30": {
   "best_spot": "Lake Ontario \u00b7 Sodus",
-  "bust": 68,
+  "bust": 56,
   "class": "lake_wind",
   "created": "2026-12-26",
   "day_grades": [
    {
     "date": "2026-12-30",
-    "grade": "good"
+    "grade": "fair"
    }
   ],
   "digest_url": "https://actingkaczual.github.io/SurfBud/event-955293963b.html",
@@ -2109,13 +2109,13 @@
   "first_day": "2026-12-30",
   "fit": 60,
   "front": "lake",
-  "grade": "good",
+  "grade": "fair",
   "key": "lake:Sodus:2026-12-30",
   "last_day": "2026-12-30",
   "region": "NY",
   "spot_notes": "east end wind event",
   "state": "WHISPER",
-  "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-30 to 2026-12-30 \u00b7 GOOD \u00b7 bust 68%",
+  "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-30 to 2026-12-30 \u00b7 FAIR \u00b7 bust 56%",
   "tod_window": "6am-7pm",
   "travel": "drive",
   "wind_hi": null,
@@ -6642,17 +6642,21 @@
  "ocean:Ditch Plains, Montauk:2026-12-29": {
   "best_spot": "Ditch Plains, Montauk",
   "briefing": null,
-  "bust": 6,
+  "bust": 5,
   "class": "noreaster",
   "created": "2026-12-25",
   "day_grades": [
    {
     "date": "2026-12-29",
-    "grade": "good"
+    "grade": "fair"
    },
    {
     "date": "2026-12-30",
-    "grade": "good"
+    "grade": "fair"
+   },
+   {
+    "date": "2026-12-31",
+    "grade": "fair"
    }
   ],
   "dest_airport": null,
@@ -6660,23 +6664,23 @@
   "drive_hours": 6.0,
   "drive_miles": 310,
   "first_day": "2026-12-29",
-  "fit": 68,
+  "fit": 47,
   "front": "ocean",
-  "grade": "good",
-  "h_m": 1.063076923076923,
+  "grade": "fair",
+  "h_m": 1.4769230769230768,
   "key": "ocean:Ditch Plains, Montauk:2026-12-29",
-  "last_day": "2026-12-30",
-  "p_s": 10.292307692307693,
+  "last_day": "2026-12-31",
+  "p_s": 10.823076923076922,
   "region": "NY",
-  "score_raw": 59,
-  "score_travel_adj": 9.8,
+  "score_raw": 64,
+  "score_travel_adj": 10.8,
   "spot_notes": "Tier 1. Cobble bottom, long mellow lines, longboard culture. September is the month. Crowds real but acceptable.\n",
-  "state": "HEADS_UP",
-  "summary": "Ditch Plains, Montauk \u00b7 2026-12-29 to 2026-12-30 \u00b7 GOOD \u00b7 fit 68% \u00b7 bust 6% \u00b7 1.1m @ 10s",
+  "state": "CONFIRMED",
+  "summary": "Ditch Plains, Montauk \u00b7 2026-12-29 to 2026-12-31 \u00b7 FAIR \u00b7 fit 47% \u00b7 bust 5% \u00b7 1.5m @ 11s",
   "travel": "drive",
-  "wind_hi": 27.1,
-  "wind_label": "offshore",
-  "wind_lo": 17.7
+  "wind_hi": 28.4,
+  "wind_label": "cross",
+  "wind_lo": 20.0
  },
  "ocean:Ditch Plains, Montauk:2026-12-30": {
   "best_spot": "Ditch Plains, Montauk",
@@ -12376,7 +12380,7 @@
  "ocean:Long Sands, York ME:2026-12-29": {
   "best_spot": "Long Sands, York ME",
   "briefing": null,
-  "bust": 6,
+  "bust": 5,
   "class": "noreaster",
   "created": "2026-12-23",
   "day_grades": [
@@ -12394,7 +12398,7 @@
    },
    {
     "date": "2027-01-01",
-    "grade": "good"
+    "grade": "epic"
    },
    {
     "date": "2027-01-02",
@@ -12406,7 +12410,7 @@
    },
    {
     "date": "2027-01-04",
-    "grade": "good"
+    "grade": "fair"
    }
   ],
   "dest_airport": null,
@@ -12414,23 +12418,23 @@
   "drive_hours": 6.5,
   "drive_miles": 370,
   "first_day": "2026-12-29",
-  "fit": 73,
+  "fit": 67,
   "front": "ocean",
-  "grade": "good",
-  "h_m": 2.58,
+  "grade": "epic",
+  "h_m": 2.803076923076923,
   "key": "ocean:Long Sands, York ME:2026-12-29",
   "last_day": "2027-01-04",
-  "p_s": 11.107692307692307,
+  "p_s": 11.076923076923077,
   "region": "ME",
-  "score_raw": 81,
-  "score_travel_adj": 12.6,
+  "score_raw": 78,
+  "score_travel_adj": 12.1,
   "spot_notes": "Tier 2, Sept-Oct window. Uncrowded mellow beachbreak, Maine crash contacts available.\n",
-  "state": "HEADS_UP",
-  "summary": "Long Sands, York ME \u00b7 2026-12-29 to 2027-01-04 \u00b7 GOOD \u00b7 fit 73% \u00b7 bust 6% \u00b7 2.6m @ 11s",
+  "state": "CONFIRMED",
+  "summary": "Long Sands, York ME \u00b7 2026-12-29 to 2027-01-04 \u00b7 EPIC \u00b7 fit 67% \u00b7 bust 5% \u00b7 2.8m @ 11s",
   "travel": "drive",
-  "wind_hi": 15.7,
-  "wind_label": "light",
-  "wind_lo": 3.0
+  "wind_hi": 15.4,
+  "wind_label": "offshore",
+  "wind_lo": 3.6
  },
  "ocean:Narragansett Town Beach:2026-07-07": {
   "best_spot": "Narragansett Town Beach",
