@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:21",
+ "updated": "2026-12-28T02:04",
  "active": [
   {
    "best_spot": "Lake Ontario \u00b7 Fair Haven",
@@ -63,12 +63,16 @@
   },
   {
    "best_spot": "Lake Ontario \u00b7 Sodus",
-   "bust": 56,
+   "bust": 44,
    "class": "lake_wind",
    "created": "2026-12-26",
    "day_grades": [
     {
      "date": "2026-12-30",
+     "grade": "fair"
+    },
+    {
+     "date": "2026-12-31",
      "grade": "fair"
     }
    ],
@@ -80,59 +84,17 @@
    "front": "lake",
    "grade": "fair",
    "key": "lake:Sodus:2026-12-30",
-   "last_day": "2026-12-30",
+   "last_day": "2026-12-31",
    "region": "NY",
    "spot_notes": "east end wind event",
-   "state": "WHISPER",
-   "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-30 to 2026-12-30 \u00b7 FAIR \u00b7 bust 56%",
-   "tod_window": "6am-7pm",
+   "state": "HEADS_UP",
+   "summary": "Lake wind event \u00b7 Sodus \u00b7 2026-12-30 to 2026-12-31 \u00b7 FAIR \u00b7 bust 44%",
+   "tod_window": "11am-7pm",
    "travel": "drive",
    "wind_hi": null,
    "wind_label": "onshore",
-   "wind_lo": 18
-  },
-  {
-   "best_spot": "Ditch Plains, Montauk",
-   "briefing": null,
-   "bust": 5,
-   "class": "winter_groundswell",
-   "created": "2026-12-20",
-   "day_grades": [
-    {
-     "date": "2026-12-25",
-     "grade": "fair"
-    },
-    {
-     "date": "2026-12-26",
-     "grade": "good"
-    },
-    {
-     "date": "2026-12-27",
-     "grade": "good"
-    }
-   ],
-   "dest_airport": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-b04eba8e8b.html",
-   "drive_hours": 6.0,
-   "drive_miles": 310,
-   "first_day": "2026-12-25",
-   "fit": 63,
-   "front": "ocean",
-   "grade": "good",
-   "h_m": 2.7492307692307696,
-   "key": "ocean:Ditch Plains, Montauk:2026-12-25",
-   "last_day": "2026-12-27",
-   "p_s": 12.473076923076924,
-   "region": "NY",
-   "score_raw": 73,
-   "score_travel_adj": 12.3,
-   "spot_notes": "Tier 1. Cobble bottom, long mellow lines, longboard culture. September is the month. Crowds real but acceptable.\n",
-   "state": "CONFIRMED",
-   "summary": "Ditch Plains, Montauk \u00b7 2026-12-25 to 2026-12-27 \u00b7 GOOD \u00b7 fit 63% \u00b7 bust 5% \u00b7 2.7m @ 12s",
-   "travel": "drive",
-   "wind_hi": 15.4,
-   "wind_label": "cross",
-   "wind_lo": 7.5
+   "wind_lo": 18,
+   "briefing": null
   },
   {
    "best_spot": "Ditch Plains, Montauk",
@@ -314,88 +276,6 @@
    "briefing": null,
    "bust": 5,
    "class": "noreaster",
-   "created": "2026-12-18",
-   "day_grades": [
-    {
-     "date": "2026-12-25",
-     "grade": "fair"
-    },
-    {
-     "date": "2026-12-26",
-     "grade": "good"
-    },
-    {
-     "date": "2026-12-27",
-     "grade": "good"
-    }
-   ],
-   "dest_airport": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-0f05065cc0.html",
-   "drive_hours": 6.5,
-   "drive_miles": 370,
-   "first_day": "2026-12-25",
-   "fit": 71,
-   "front": "ocean",
-   "grade": "good",
-   "h_m": 2.9923076923076923,
-   "key": "ocean:Long Sands, York ME:2026-12-25",
-   "last_day": "2026-12-27",
-   "p_s": 11.584615384615384,
-   "region": "ME",
-   "score_raw": 74,
-   "score_travel_adj": 11.4,
-   "spot_notes": "Tier 2, Sept-Oct window. Uncrowded mellow beachbreak, Maine crash contacts available.\n",
-   "state": "CONFIRMED",
-   "summary": "Long Sands, York ME \u00b7 2026-12-25 to 2026-12-27 \u00b7 GOOD \u00b7 fit 71% \u00b7 bust 5% \u00b7 3.0m @ 12s",
-   "travel": "drive",
-   "wind_hi": 12.6,
-   "wind_label": "cross",
-   "wind_lo": 3.2
-  },
-  {
-   "best_spot": "Long Sands, York ME",
-   "briefing": null,
-   "bust": 5,
-   "class": "noreaster",
-   "created": "2026-12-26",
-   "day_grades": [
-    {
-     "date": "2026-12-26",
-     "grade": "good"
-    },
-    {
-     "date": "2026-12-27",
-     "grade": "good"
-    }
-   ],
-   "dest_airport": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-3bd811e2bd.html",
-   "drive_hours": 6.5,
-   "drive_miles": 370,
-   "first_day": "2026-12-26",
-   "fit": 89,
-   "front": "ocean",
-   "grade": "good",
-   "h_m": 1.2630769230769232,
-   "key": "ocean:Long Sands, York ME:2026-12-26",
-   "last_day": "2026-12-27",
-   "p_s": 10.892307692307693,
-   "region": "ME",
-   "score_raw": 72,
-   "score_travel_adj": 11.1,
-   "spot_notes": "Tier 2, Sept-Oct window. Uncrowded mellow beachbreak, Maine crash contacts available.\n",
-   "state": "CONFIRMED",
-   "summary": "Long Sands, York ME \u00b7 2026-12-26 to 2026-12-27 \u00b7 GOOD \u00b7 fit 89% \u00b7 bust 5% \u00b7 1.3m @ 11s",
-   "travel": "drive",
-   "wind_hi": 12.2,
-   "wind_label": "cross",
-   "wind_lo": 5.1
-  },
-  {
-   "best_spot": "Long Sands, York ME",
-   "briefing": null,
-   "bust": 5,
-   "class": "noreaster",
    "created": "2026-12-23",
    "day_grades": [
     {
@@ -424,10 +304,6 @@
     },
     {
      "date": "2027-01-04",
-     "grade": "good"
-    },
-    {
-     "date": "2027-01-05",
      "grade": "fair"
     }
    ],
@@ -436,66 +312,23 @@
    "drive_hours": 6.5,
    "drive_miles": 370,
    "first_day": "2026-12-29",
-   "fit": 67,
+   "fit": 72,
    "front": "ocean",
    "grade": "good",
-   "h_m": 2.776923076923077,
+   "h_m": 2.7800000000000002,
    "key": "ocean:Long Sands, York ME:2026-12-29",
-   "last_day": "2027-01-05",
-   "p_s": 11.284615384615385,
+   "last_day": "2027-01-04",
+   "p_s": 11.365384615384615,
    "region": "ME",
-   "score_raw": 82,
-   "score_travel_adj": 12.6,
+   "score_raw": 84,
+   "score_travel_adj": 13.1,
    "spot_notes": "Tier 2, Sept-Oct window. Uncrowded mellow beachbreak, Maine crash contacts available.\n",
    "state": "CONFIRMED",
-   "summary": "Long Sands, York ME \u00b7 2026-12-29 to 2027-01-05 \u00b7 GOOD \u00b7 fit 67% \u00b7 bust 5% \u00b7 2.8m @ 11s",
+   "summary": "Long Sands, York ME \u00b7 2026-12-29 to 2027-01-04 \u00b7 GOOD \u00b7 fit 72% \u00b7 bust 5% \u00b7 2.8m @ 11s",
    "travel": "drive",
-   "wind_hi": 15.2,
-   "wind_label": "cross",
-   "wind_lo": 5.9
-  },
-  {
-   "best_spot": "Narragansett Town Beach",
-   "briefing": null,
-   "bust": 5,
-   "class": "noreaster",
-   "created": "2026-12-19",
-   "day_grades": [
-    {
-     "date": "2026-12-25",
-     "grade": "fair"
-    },
-    {
-     "date": "2026-12-26",
-     "grade": "good"
-    },
-    {
-     "date": "2026-12-27",
-     "grade": "good"
-    }
-   ],
-   "dest_airport": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-d7fb7ed95d.html",
-   "drive_hours": 4.75,
-   "drive_miles": 280,
-   "first_day": "2026-12-25",
-   "fit": 69,
-   "front": "ocean",
-   "grade": "good",
-   "h_m": 2.696923076923077,
-   "key": "ocean:Narragansett Town Beach:2026-12-25",
-   "last_day": "2026-12-27",
-   "p_s": 12.569230769230769,
-   "region": "RI",
-   "score_raw": 82,
-   "score_travel_adj": 17.4,
-   "spot_notes": "Tier 1. Sand bottom, longboard-friendly. Check Matunuck same strike, 15 min west, handles more size and quieter.\n",
-   "state": "CONFIRMED",
-   "summary": "Narragansett Town Beach \u00b7 2026-12-25 to 2026-12-27 \u00b7 GOOD \u00b7 fit 69% \u00b7 bust 5% \u00b7 2.7m @ 13s",
-   "travel": "drive",
-   "wind_hi": 12.1,
-   "wind_label": "cross",
-   "wind_lo": 5.6
+   "wind_hi": 16.3,
+   "wind_label": "offshore",
+   "wind_lo": 2.2
   },
   {
    "best_spot": "Narragansett Town Beach",
@@ -694,40 +527,60 @@
    "briefing": null,
    "bust": 5,
    "class": "noreaster",
-   "created": "2026-12-20",
+   "created": "2026-12-27",
    "day_grades": [
-    {
-     "date": "2026-12-26",
-     "grade": "good"
-    },
     {
      "date": "2026-12-27",
      "grade": "good"
+    },
+    {
+     "date": "2026-12-28",
+     "grade": "good"
+    },
+    {
+     "date": "2026-12-29",
+     "grade": "good"
+    },
+    {
+     "date": "2026-12-30",
+     "grade": "fair"
+    },
+    {
+     "date": "2026-12-31",
+     "grade": "fair"
+    },
+    {
+     "date": "2027-01-01",
+     "grade": "fair"
+    },
+    {
+     "date": "2027-01-02",
+     "grade": "fair"
     }
    ],
    "dest_airport": "JFK",
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-0f6e2a3dc9.html",
+   "digest_url": "https://actingkaczual.github.io/SurfBud/event-f447c43105.html",
    "drive_hours": 4.75,
    "drive_miles": 240,
-   "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202026-12-25%20through%202027-01-03",
-   "first_day": "2026-12-26",
-   "fit": 77,
+   "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202026-12-26%20through%202027-01-03",
+   "first_day": "2026-12-27",
+   "fit": 60,
    "front": "ocean",
    "grade": "good",
-   "h_m": 1.0415384615384615,
-   "key": "ocean:Rockaway Beach (90th St peaks):2026-12-26",
-   "last_day": "2026-12-27",
-   "p_s": 10.146153846153847,
+   "h_m": 0.7507692307692307,
+   "key": "ocean:Rockaway Beach (90th St peaks):2026-12-27",
+   "last_day": "2027-01-02",
+   "p_s": 8.911538461538461,
    "region": "NY",
-   "score_raw": 71,
-   "score_travel_adj": 15.2,
+   "score_raw": 79,
+   "score_travel_adj": 16.7,
    "spot_notes": "The ITH-JFK play: daily Delta nonstop, ~3hr door to sand, faster than driving. Regional jet means NO longboard in the hold; carry rubber, rent or stash a board (Boarders / Locals, 90th St). Punchy jetty peaks, best on S swell with N wind, fall hurricane season aligns with warm water. Fair day here can beat a good day 6 hrs away.\n",
    "state": "CONFIRMED",
-   "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-26 to 2026-12-27 \u00b7 GOOD \u00b7 fit 77% \u00b7 bust 5% \u00b7 1.0m @ 10s",
+   "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-27 to 2027-01-02 \u00b7 GOOD \u00b7 fit 60% \u00b7 bust 5% \u00b7 0.8m @ 9s",
    "travel": "fly_or_drive",
-   "wind_hi": 14.7,
-   "wind_label": "onshore",
-   "wind_lo": 3.7
+   "wind_hi": 22.7,
+   "wind_label": "cross",
+   "wind_lo": 4.8
   },
   {
    "best_spot": "Rockaway Beach (90th St peaks)",
@@ -822,136 +675,6 @@
    "wind_hi": 9.6,
    "wind_label": "offshore",
    "wind_lo": 8.1
-  },
-  {
-   "key": "ocean:Narragansett Town Beach:2026-12-27",
-   "class": "windswell",
-   "front": "ocean",
-   "state": "CONFIRMED",
-   "first_day": "2026-12-27",
-   "last_day": "2026-12-27",
-   "created": "2026-12-27",
-   "h_m": 0.6107692307692307,
-   "p_s": 8.680769230769231,
-   "wind_lo": 3.4,
-   "wind_hi": 3.4,
-   "wind_label": "light",
-   "region": "RI",
-   "drive_miles": 280,
-   "day_grades": [
-    {
-     "date": "2026-12-27",
-     "grade": "good"
-    }
-   ],
-   "grade": "good",
-   "bust": 5,
-   "fit": 75,
-   "score_raw": 73,
-   "score_travel_adj": 15.4,
-   "best_spot": "Narragansett Town Beach",
-   "summary": "Narragansett Town Beach \u00b7 2026-12-27 to 2026-12-27 \u00b7 GOOD \u00b7 fit 75% \u00b7 bust 5% \u00b7 0.6m @ 9s",
-   "travel": "drive",
-   "dest_airport": null,
-   "spot_notes": "Tier 1. Sand bottom, longboard-friendly. Check Matunuck same strike, 15 min west, handles more size and quieter.\n",
-   "drive_hours": 4.75,
-   "briefing": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-a6e5f0f999.html"
-  },
-  {
-   "key": "ocean:Long Sands, York ME:2026-12-27",
-   "class": "noreaster",
-   "front": "ocean",
-   "state": "CONFIRMED",
-   "first_day": "2026-12-27",
-   "last_day": "2026-12-27",
-   "created": "2026-12-27",
-   "h_m": 0.7384615384615384,
-   "p_s": 9.203846153846154,
-   "wind_lo": 4.8,
-   "wind_hi": 4.8,
-   "wind_label": "light",
-   "region": "ME",
-   "drive_miles": 370,
-   "day_grades": [
-    {
-     "date": "2026-12-27",
-     "grade": "good"
-    }
-   ],
-   "grade": "good",
-   "bust": 5,
-   "fit": 99,
-   "score_raw": 75,
-   "score_travel_adj": 11.6,
-   "best_spot": "Long Sands, York ME",
-   "summary": "Long Sands, York ME \u00b7 2026-12-27 to 2026-12-27 \u00b7 GOOD \u00b7 fit 99% \u00b7 bust 5% \u00b7 0.7m @ 9s",
-   "travel": "drive",
-   "dest_airport": null,
-   "spot_notes": "Tier 2, Sept-Oct window. Uncrowded mellow beachbreak, Maine crash contacts available.\n",
-   "drive_hours": 6.5,
-   "briefing": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-37e266c6a5.html"
-  },
-  {
-   "key": "ocean:Rockaway Beach (90th St peaks):2026-12-27",
-   "class": "noreaster",
-   "front": "ocean",
-   "state": "CONFIRMED",
-   "first_day": "2026-12-27",
-   "last_day": "2027-01-02",
-   "created": "2026-12-27",
-   "h_m": 0.7507692307692307,
-   "p_s": 8.911538461538461,
-   "wind_lo": 4.8,
-   "wind_hi": 22.7,
-   "wind_label": "cross",
-   "region": "NY",
-   "drive_miles": 240,
-   "day_grades": [
-    {
-     "date": "2026-12-27",
-     "grade": "good"
-    },
-    {
-     "date": "2026-12-28",
-     "grade": "good"
-    },
-    {
-     "date": "2026-12-29",
-     "grade": "good"
-    },
-    {
-     "date": "2026-12-30",
-     "grade": "fair"
-    },
-    {
-     "date": "2026-12-31",
-     "grade": "fair"
-    },
-    {
-     "date": "2027-01-01",
-     "grade": "fair"
-    },
-    {
-     "date": "2027-01-02",
-     "grade": "fair"
-    }
-   ],
-   "grade": "good",
-   "bust": 5,
-   "fit": 60,
-   "score_raw": 79,
-   "score_travel_adj": 16.7,
-   "best_spot": "Rockaway Beach (90th St peaks)",
-   "summary": "Rockaway Beach (90th St peaks) \u00b7 2026-12-27 to 2027-01-02 \u00b7 GOOD \u00b7 fit 60% \u00b7 bust 5% \u00b7 0.8m @ 9s",
-   "travel": "fly_or_drive",
-   "dest_airport": "JFK",
-   "spot_notes": "The ITH-JFK play: daily Delta nonstop, ~3hr door to sand, faster than driving. Regional jet means NO longboard in the hold; carry rubber, rent or stash a board (Boarders / Locals, 90th St). Punchy jetty peaks, best on S swell with N wind, fall hurricane season aligns with warm water. Fair day here can beat a good day 6 hrs away.\n",
-   "drive_hours": 4.75,
-   "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202026-12-26%20through%202027-01-03",
-   "briefing": null,
-   "digest_url": "https://actingkaczual.github.io/SurfBud/event-f447c43105.html"
   }
  ],
  "tropical": []
