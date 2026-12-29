@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-25",
-   "title": "It's on: Long Sands (ME) Thu-Wed (9/24-9/30)",
-   "at": "20:27"
-  },
-  {
-   "day": "2026-11-25",
-   "title": "Worth a look: Long Sands (ME) Tue (9/22)",
-   "at": "20:27"
-  },
-  {
    "day": "2026-11-26",
    "title": "It's on: [FLY OK] Rockaway Beach (NY) Thu-Sat (9/24-9/26)",
    "at": "20:08"
@@ -299,19 +289,19 @@
    "day": "2026-12-27",
    "title": "Brewing: Ditch Plains (NY) Sat (10/17)",
    "at": "17:21"
+  },
+  {
+   "day": "2026-12-29",
+   "title": "Brewing: Narragansett Town Beach (RI) Sat (10/17)",
+   "at": "18:46"
+  },
+  {
+   "day": "2026-12-29",
+   "title": "Worth a look: Ditch Plains (NY) Wed-Thu (10/14-10/15)",
+   "at": "18:46"
   }
  ],
  "queue": [
-  {
-   "title": "Brewing: Narragansett Town Beach (RI) Sat (10/17)",
-   "body": "55% go, 6% bust. Waist-high (2-3 ft). Offshore wind (20mph). 4.75hr drive (280mi). Speculative; will confirm or call off. Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-7d6a1cfbb6.html"
-  },
-  {
-   "title": "Worth a look: Ditch Plains (NY) Wed-Thu (10/14-10/15)",
-   "body": "40% go, 5% bust. Waist-high (1-2 ft). Cross wind (11mph). 6hr drive (310mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-ae45da8b4f.html"
-  },
   {
    "title": "Worth a look: Narragansett Town Beach (RI) Wed-Thu (10/14-10/15)",
    "body": "42% go, 5% bust. Waist-high (1-2 ft). Light wind (6-8mph). 4.75hr drive (280mi). Tap for digest.",
@@ -1736,6 +1726,11 @@
    "title": "Big one brewing: [FLY OK] Rockaway Beach (NY) Tue-Wed (1/5-1/6)",
    "body": "98% go, 30% bust. Chest-high (3-4 ft). Cross wind (4-9mph). 4.75hr drive (240mi) or fly: fares not configured. Speculative; will confirm or call off. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-6702a88f28.html"
+  },
+  {
+   "title": "It's on: [FLY OK] Rockaway Beach (NY) Tue-Sat (12/29-1/2)",
+   "body": "74% go, 5% bust. Head-high (4-5 ft). Offshore wind (4-16mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-3ef9d0f799.html"
   }
  ]
 }
