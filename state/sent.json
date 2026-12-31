@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-27",
-   "title": "Worth a look: Ditch Plains (NY) Sat (9/26)",
-   "at": "19:55"
-  },
-  {
-   "day": "2026-11-27",
-   "title": "It's on: Narragansett Town Beach (RI) Sat-Mon (9/26-9/28)",
-   "at": "19:55"
-  },
-  {
    "day": "2026-11-28",
    "title": "Worth a look: Long Sands (ME) Sun (9/27)",
    "at": "18:53"
@@ -299,19 +289,19 @@
    "day": "2026-12-30",
    "title": "It's on: Long Sands (ME) Wed-Thu (10/14-10/15)",
    "at": "18:24"
+  },
+  {
+   "day": "2026-12-31",
+   "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Wed-Thu (10/14-10/15)",
+   "at": "18:39"
+  },
+  {
+   "day": "2026-12-31",
+   "title": "Brewing: Long Sands (ME) Tue-Fri (10/20-10/23)",
+   "at": "18:39"
   }
  ],
  "queue": [
-  {
-   "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Wed-Thu (10/14-10/15)",
-   "body": "41% go, 5% bust. Waist-high (1-2 ft). Cross wind (9mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-51a9d33f14.html"
-  },
-  {
-   "title": "Brewing: Long Sands (ME) Tue-Fri (10/20-10/23)",
-   "body": "57% go, 18% bust. Knee-high (1-1 ft). Light wind (4-8mph). 6.5hr drive (370mi). Speculative; will confirm or call off. Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-de47c55851.html"
-  },
   {
    "title": "Brewing: [FLY OK] Rockaway Beach (NY) Tue-Fri (10/20-10/23)",
    "body": "65% go, 18% bust. Knee-high (1-1 ft). Light wind (5-8mph). 4.75hr drive (240mi) or fly: fares not configured. Speculative; will confirm or call off. Tap for digest.",
@@ -1761,6 +1751,31 @@
    "title": "Big one brewing: [FLY OK] Rockaway Beach (NY) Wed-Thu (1/6-1/7)",
    "body": "88% go, 24% bust. Chest-high (2-3 ft). Light wind (2-3mph). 4.75hr drive (240mi) or fly: fares not configured. Speculative; will confirm or call off. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-7149e58a00.html"
+  },
+  {
+   "title": "It's on: Ditch Plains (NY) Thu-Fri (12/31-1/1)",
+   "body": "61% go, 5% bust. Knee-high (1-2 ft). Cross wind (3-9mph). 6hr drive (310mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-3c28bc0477.html"
+  },
+  {
+   "title": "Worth a look: Narragansett Town Beach (RI) Thu (12/31)",
+   "body": "30% go, 5% bust. Knee-high (1-2 ft). Light wind (6mph). 4.75hr drive (280mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-63800a1ce9.html"
+  },
+  {
+   "title": "It's on: Long Sands (ME) Thu-Sat (12/31-1/9)",
+   "body": "79% go, 5% bust. Chest-high (2-3 ft). Light wind (2-10mph). 6.5hr drive (370mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-7382f54aaf.html"
+  },
+  {
+   "title": "It's on: [FLY OK] Rockaway Beach (NY) Thu-Sat (12/31-1/2)",
+   "body": "71% go, 5% bust. Knee-high (1-2 ft). Light wind (4-9mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-b3cd5a26cd.html"
+  },
+  {
+   "title": "Brewing: [FLY OK] Rockaway Beach (NY) Mon-Sat (1/4-1/9)",
+   "body": "77% go, 12% bust. Overhead (4-5 ft). Light wind (4-9mph). 4.75hr drive (240mi) or fly: fares not configured. Speculative; will confirm or call off. Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-372b7aa10a.html"
   }
  ]
 }
