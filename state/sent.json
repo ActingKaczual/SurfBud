@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "day": "2026-11-29",
-   "title": "Brewing: [FLY OK] Rockaway Beach (NY) Mon-Sun (9/28-10/4)",
-   "at": "19:12"
-  },
-  {
-   "day": "2026-11-29",
-   "title": "It's on: Long Sands (ME) Tue-Sat (9/29-10/3)",
-   "at": "19:12"
-  },
-  {
    "day": "2026-12-01",
    "title": "Worth a look: Ditch Plains (NY) Mon-Tue (9/28-9/29)",
    "at": "10:46"
@@ -299,19 +289,19 @@
    "day": "2027-01-01",
    "title": "Worth a look: Ditch Plains (NY) Thu (10/15)",
    "at": "18:50"
+  },
+  {
+   "day": "2027-01-02",
+   "title": "Worth a look: Narragansett Town Beach (RI) Thu (10/15)",
+   "at": "17:22"
+  },
+  {
+   "day": "2027-01-02",
+   "title": "Worth a look: Long Sands (ME) Thu (10/15)",
+   "at": "17:22"
   }
  ],
  "queue": [
-  {
-   "title": "Worth a look: Narragansett Town Beach (RI) Thu (10/15)",
-   "body": "30% go, 5% bust. Knee-high (1-2 ft). Offshore wind (8mph). 4.75hr drive (280mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-73dcb09ef0.html"
-  },
-  {
-   "title": "Worth a look: Long Sands (ME) Thu (10/15)",
-   "body": "29% go, 5% bust. Knee-high (1-2 ft). Light wind (7mph). 6.5hr drive (370mi). Tap for digest.",
-   "click": "https://actingkaczual.github.io/SurfBud/event-f18385085e.html"
-  },
   {
    "title": "Worth a look: [FLY OK] Rockaway Beach (NY) Thu (10/15)",
    "body": "30% go, 5% bust. Knee-high (1-2 ft). Light wind (8mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
@@ -1786,6 +1776,16 @@
    "title": "It's on: [FLY OK] Rockaway Beach (NY) Mon-Sat (1/4-1/9)",
    "body": "84% go, 5% bust. Well overhead (6-7 ft). Light wind (5-10mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
    "click": "https://actingkaczual.github.io/SurfBud/event-372b7aa10a.html"
+  },
+  {
+   "title": "Drop everything: Long Sands (ME) Sat-Mon (1/2-1/11)",
+   "body": "81% go, 5% bust. Waist-high (2-3 ft). Light wind (2-12mph). 6.5hr drive (370mi). Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-09ef26decc.html"
+  },
+  {
+   "title": "It's on: [FLY OK] Rockaway Beach (NY) Sat (1/2)",
+   "body": "80% go, 5% bust. Waist-high (1-2 ft). Offshore wind (10mph). 4.75hr drive (240mi) or fly: fares not configured. Tap for digest.",
+   "click": "https://actingkaczual.github.io/SurfBud/event-6a0988fe69.html"
   }
  ]
 }

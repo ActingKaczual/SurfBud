@@ -6812,6 +6812,40 @@
   "wind_label": "light",
   "wind_lo": 5.0
  },
+ "ocean:Ditch Plains, Montauk:2027-01-09": {
+  "best_spot": "Ditch Plains, Montauk",
+  "bust": 30,
+  "class": "noreaster",
+  "created": "2027-01-02",
+  "day_grades": [
+   {
+    "date": "2027-01-09",
+    "grade": "good"
+   }
+  ],
+  "dest_airport": null,
+  "digest_url": "https://actingkaczual.github.io/SurfBud/event-27cc4bd922.html",
+  "drive_hours": 6.0,
+  "drive_miles": 310,
+  "first_day": "2027-01-09",
+  "fit": 73,
+  "front": "ocean",
+  "grade": "good",
+  "h_m": 0.4553846153846154,
+  "key": "ocean:Ditch Plains, Montauk:2027-01-09",
+  "last_day": "2027-01-09",
+  "p_s": 9.703846153846154,
+  "region": "NY",
+  "score_raw": 64,
+  "score_travel_adj": 10.7,
+  "spot_notes": "Tier 1. Cobble bottom, long mellow lines, longboard culture. September is the month. Crowds real but acceptable.\n",
+  "state": "WHISPER",
+  "summary": "Ditch Plains, Montauk \u00b7 2027-01-09 to 2027-01-09 \u00b7 GOOD \u00b7 fit 73% \u00b7 bust 30% \u00b7 0.5m @ 10s",
+  "travel": "drive",
+  "wind_hi": 6.0,
+  "wind_label": "light",
+  "wind_lo": 6.0
+ },
  "ocean:Long Sands, York ME:2026-07-07": {
   "best_spot": "Long Sands, York ME",
   "briefing": null,
@@ -12748,6 +12782,77 @@
   "wind_label": "light",
   "wind_lo": 2.5
  },
+ "ocean:Long Sands, York ME:2027-01-02": {
+  "best_spot": "Long Sands, York ME",
+  "briefing": null,
+  "bust": 5,
+  "class": "winter_groundswell",
+  "created": "2027-01-02",
+  "day_grades": [
+   {
+    "date": "2027-01-02",
+    "grade": "good"
+   },
+   {
+    "date": "2027-01-03",
+    "grade": "fair"
+   },
+   {
+    "date": "2027-01-04",
+    "grade": "fair"
+   },
+   {
+    "date": "2027-01-05",
+    "grade": "good"
+   },
+   {
+    "date": "2027-01-06",
+    "grade": "good"
+   },
+   {
+    "date": "2027-01-07",
+    "grade": "epic"
+   },
+   {
+    "date": "2027-01-08",
+    "grade": "epic"
+   },
+   {
+    "date": "2027-01-09",
+    "grade": "good"
+   },
+   {
+    "date": "2027-01-10",
+    "grade": "fair"
+   },
+   {
+    "date": "2027-01-11",
+    "grade": "good"
+   }
+  ],
+  "dest_airport": null,
+  "digest_url": "https://actingkaczual.github.io/SurfBud/event-09ef26decc.html",
+  "drive_hours": 6.5,
+  "drive_miles": 370,
+  "first_day": "2027-01-02",
+  "fit": 81,
+  "front": "ocean",
+  "grade": "epic",
+  "h_m": 0.696923076923077,
+  "key": "ocean:Long Sands, York ME:2027-01-02",
+  "last_day": "2027-01-11",
+  "p_s": 10.684615384615386,
+  "region": "ME",
+  "score_raw": 89,
+  "score_travel_adj": 13.7,
+  "spot_notes": "Tier 2, Sept-Oct window. Uncrowded mellow beachbreak, Maine crash contacts available.\n",
+  "state": "CONFIRMED",
+  "summary": "Long Sands, York ME \u00b7 2027-01-02 to 2027-01-11 \u00b7 EPIC \u00b7 fit 81% \u00b7 bust 5% \u00b7 0.7m @ 11s",
+  "travel": "drive",
+  "wind_hi": 11.6,
+  "wind_label": "light",
+  "wind_lo": 1.6
+ },
  "ocean:Long Sands, York ME:2027-01-04": {
   "best_spot": "Long Sands, York ME",
   "briefing": null,
@@ -17772,6 +17877,40 @@
   "wind_hi": 2.6,
   "wind_label": "light",
   "wind_lo": 2.6
+ },
+ "ocean:Narragansett Town Beach:2027-01-09": {
+  "best_spot": "Narragansett Town Beach",
+  "bust": 30,
+  "class": "noreaster",
+  "created": "2027-01-02",
+  "day_grades": [
+   {
+    "date": "2027-01-09",
+    "grade": "fair"
+   }
+  ],
+  "dest_airport": null,
+  "digest_url": "https://actingkaczual.github.io/SurfBud/event-8b5feb39f0.html",
+  "drive_hours": 4.75,
+  "drive_miles": 280,
+  "first_day": "2027-01-09",
+  "fit": 51,
+  "front": "ocean",
+  "grade": "fair",
+  "h_m": 0.3830769230769231,
+  "key": "ocean:Narragansett Town Beach:2027-01-09",
+  "last_day": "2027-01-09",
+  "p_s": 9.8,
+  "region": "RI",
+  "score_raw": 62,
+  "score_travel_adj": 13.1,
+  "spot_notes": "Tier 1. Sand bottom, longboard-friendly. Check Matunuck same strike, 15 min west, handles more size and quieter.\n",
+  "state": "WHISPER",
+  "summary": "Narragansett Town Beach \u00b7 2027-01-09 to 2027-01-09 \u00b7 FAIR \u00b7 fit 51% \u00b7 bust 30% \u00b7 0.4m @ 10s",
+  "travel": "drive",
+  "wind_hi": 7.0,
+  "wind_label": "light",
+  "wind_lo": 7.0
  },
  "ocean:Rockaway Beach (90th St peaks):2026-07-07": {
   "best_spot": "Rockaway Beach (90th St peaks)",
@@ -23902,41 +24041,39 @@
  },
  "ocean:Rockaway Beach (90th St peaks):2027-01-02": {
   "best_spot": "Rockaway Beach (90th St peaks)",
-  "bust": 30,
+  "briefing": null,
+  "bust": 5,
   "class": "noreaster",
   "created": "2026-12-26",
   "day_grades": [
    {
     "date": "2027-01-02",
-    "grade": "fair"
-   },
-   {
-    "date": "2027-01-03",
-    "grade": "fair"
+    "grade": "good"
    }
   ],
   "dest_airport": "JFK",
   "digest_url": "https://actingkaczual.github.io/SurfBud/event-6a0988fe69.html",
   "drive_hours": 4.75,
   "drive_miles": 240,
+  "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202027-01-01%20through%202027-01-03",
   "first_day": "2027-01-02",
-  "fit": 55,
+  "fit": 80,
   "front": "ocean",
-  "grade": "fair",
-  "h_m": 0.35076923076923083,
+  "grade": "good",
+  "h_m": 0.47692307692307695,
   "key": "ocean:Rockaway Beach (90th St peaks):2027-01-02",
-  "last_day": "2027-01-03",
-  "p_s": 10.615384615384615,
+  "last_day": "2027-01-02",
+  "p_s": 11.003846153846155,
   "region": "NY",
-  "score_raw": 71,
-  "score_travel_adj": 15.0,
+  "score_raw": 74,
+  "score_travel_adj": 15.6,
   "spot_notes": "The ITH-JFK play: daily Delta nonstop, ~3hr door to sand, faster than driving. Regional jet means NO longboard in the hold; carry rubber, rent or stash a board (Boarders / Locals, 90th St). Punchy jetty peaks, best on S swell with N wind, fall hurricane season aligns with warm water. Fair day here can beat a good day 6 hrs away.\n",
-  "state": "WHISPER",
-  "summary": "Rockaway Beach (90th St peaks) \u00b7 2027-01-02 to 2027-01-03 \u00b7 FAIR \u00b7 fit 55% \u00b7 bust 30% \u00b7 0.4m @ 11s",
+  "state": "CONFIRMED",
+  "summary": "Rockaway Beach (90th St peaks) \u00b7 2027-01-02 to 2027-01-02 \u00b7 GOOD \u00b7 fit 80% \u00b7 bust 5% \u00b7 0.5m @ 11s",
   "travel": "fly_or_drive",
-  "wind_hi": 9.6,
+  "wind_hi": 9.9,
   "wind_label": "offshore",
-  "wind_lo": 8.1
+  "wind_lo": 9.9
  },
  "ocean:Rockaway Beach (90th St peaks):2027-01-04": {
   "best_spot": "Rockaway Beach (90th St peaks)",
@@ -23959,40 +24096,44 @@
    },
    {
     "date": "2027-01-07",
-    "grade": "good"
+    "grade": "epic"
    },
    {
     "date": "2027-01-08",
-    "grade": "good"
+    "grade": "epic"
    },
    {
     "date": "2027-01-09",
     "grade": "good"
+   },
+   {
+    "date": "2027-01-10",
+    "grade": "fair"
    }
   ],
   "dest_airport": "JFK",
   "digest_url": "https://actingkaczual.github.io/SurfBud/event-372b7aa10a.html",
   "drive_hours": 4.75,
   "drive_miles": 240,
-  "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202027-01-03%20through%202027-01-10",
+  "fare_note": "Fare: fares not configured  https://www.google.com/travel/flights?q=Flights%20from%20ITH%20to%20JFK%20on%202027-01-03%20through%202027-01-11",
   "first_day": "2027-01-04",
-  "fit": 84,
+  "fit": 80,
   "front": "ocean",
-  "grade": "good",
-  "h_m": 2.0138461538461536,
+  "grade": "epic",
+  "h_m": 1.9492307692307693,
   "key": "ocean:Rockaway Beach (90th St peaks):2027-01-04",
-  "last_day": "2027-01-09",
-  "p_s": 11.669230769230769,
+  "last_day": "2027-01-10",
+  "p_s": 11.803846153846154,
   "region": "NY",
-  "score_raw": 91,
-  "score_travel_adj": 19.2,
+  "score_raw": 90,
+  "score_travel_adj": 19.1,
   "spot_notes": "The ITH-JFK play: daily Delta nonstop, ~3hr door to sand, faster than driving. Regional jet means NO longboard in the hold; carry rubber, rent or stash a board (Boarders / Locals, 90th St). Punchy jetty peaks, best on S swell with N wind, fall hurricane season aligns with warm water. Fair day here can beat a good day 6 hrs away.\n",
   "state": "CONFIRMED",
-  "summary": "Rockaway Beach (90th St peaks) \u00b7 2027-01-04 to 2027-01-09 \u00b7 GOOD \u00b7 fit 84% \u00b7 bust 5% \u00b7 2.0m @ 12s",
+  "summary": "Rockaway Beach (90th St peaks) \u00b7 2027-01-04 to 2027-01-10 \u00b7 EPIC \u00b7 fit 80% \u00b7 bust 5% \u00b7 1.9m @ 12s",
   "travel": "fly_or_drive",
-  "wind_hi": 9.8,
+  "wind_hi": 10.3,
   "wind_label": "light",
-  "wind_lo": 4.8
+  "wind_lo": 3.2
  },
  "ocean:Rockaway Beach (90th St peaks):2027-01-05": {
   "best_spot": "Rockaway Beach (90th St peaks)",
